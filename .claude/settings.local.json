@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Project\\\\zen\\\\oracle\\\\laravel-oci\\\\storage\\\\oracle\\\\wallet\")",
+      "Bash(Out-Null)",
+      "Bash(Write-Output \"Created\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Project\\\\zen\\\\oracle\\\\laravel-oci\\\\storage\\\\oracle\\\\wallet\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Project\\\\zen\\\\oracle\\\\laravel-oci\\\\app\\\\Models\\\\Concerns\")"
+    ]
+  }
+}
